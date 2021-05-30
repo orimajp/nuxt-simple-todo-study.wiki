@@ -73,3 +73,62 @@ declare module '*.vue' {
   export default Vue
 }
 ```
+
+# フォルダ/ファイル概要
+雛形として作成されたフォルダやファイルについての概要を説明します。
+
+## フォルダ
+### assets/ [Nuxt.js標準]
+イメージファイルやスタイルシートなどを格納します。
+
+### components/ [Nuxt.js標準]
+コンポーネントファイルを格納。
+
+### layouts/ [Nuxt.js標準]
+レイアウトファイルおよびエラーファイルを格納。デフォルトではlayout.vueがレイアウトとして利用される。
+
+### middleware/ [Nuxt.js標準]
+Nuxt.jsのミドルウェアファイルを格納。
+
+### node_module/
+npm installされたnodeモジュールを格納。
+
+### pages/ [Nuxt.js標準]
+ページコンポーネントを格納。
+
+### plugins/ [Nuxt.js標準]
+Vue.jsのプラグインファイルを格納。
+
+### static/ [Nuxt.js標準]
+ビルド時にルートフォルダに生成されるファイルを格納。
+
+### store/ [Nuxt.js標準]
+Vuex用ストアファイルを格納。
+
+### types/
+TypeScript型定義ファイルを格納。
+
+## ファイル
+### .editconfig
+VS code用？
+
+### .eslintrc.js
+ESLint設定ファイル。
+
+### .gitignore
+Git対象外定義ファイル。
+
+### .prettierrc
+Prettier設定ファイル。
+
+### nuxt.config.js [Nuxt.js標準]
+Nuxt.js設定ファイル。
+
+### package.json
+npm install対象のnodeモジュールやスクリプト定義を行う。
+
+### package-lock.json
+導入されたnodeモジュールのバージョンを固定するための定義。
+
+### tsconfig.json
+TypeScriptの設定ファイル。
