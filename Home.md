@@ -19,7 +19,8 @@ Vue.js界隈では、昨年秋にリリースされたバージョン3への過�
 
 ## 開発ツール
 * Vue.jsやTypeScriptの編集に適したIDEまたはエディタ
-例) VS code + Veturプラグイン、WebStorm
+
+> 例) VS code + Veturプラグイン、WebStorm
 
 ## 利用技術
 * Nuxt.js 2.x
